@@ -1,0 +1,2642 @@
+[
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 52.7,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 32.0,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 34.2,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 30.4,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 37.0,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 29.6,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 44.9,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 32.0,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 36.2,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 32.3,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 35.0,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 40.9,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 42.4,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 37.3,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 30.8,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 27.1,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 30.7,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 35.8,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 43.0,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 47.3,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 33.0,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 41.1,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 36.7,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 34.7,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 37.0,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 32.8,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 34.1,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 42.2,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 31.2,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 42.7,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 35.1,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 39.0,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "NO2",
+    "year": 2013,
+    "value": 48.9,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 50.7,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 32.6,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 35.0,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 30.9,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 37.6,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 29.9,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 43.9,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 32.0,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 36.6,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 33.1,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 35.2,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 41.2,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 41.1,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 37.7,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 31.6,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 28.0,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 32.0,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 35.7,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 42.8,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 44.6,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 33.1,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 40.2,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 36.5,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 34.5,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 37.6,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 33.8,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 34.1,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 41.8,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 31.4,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 43.0,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 35.8,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 38.3,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "NO2",
+    "year": 2016,
+    "value": 47.0,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 39.8654842073809,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 25.3239056401651,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 27.6658526929558,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 24.2491026535829,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 29.1905433384002,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 23.0426928561966,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 34.9394237634387,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 24.769320965619,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 28.5255818012698,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 26.2961912335377,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 27.4048543065314,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 32.1225720974916,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 31.9217004246817,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 29.0805689424925,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 24.9151651364697,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 21.9796476231324,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 25.6013087551269,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 28.6375846652837,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 33.9296614148493,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 34.9475191880765,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 25.3605798136531,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 30.9022116190277,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 27.697545367858,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 26.7194395549438,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 29.2301534496376,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 26.4233516392583,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 26.3655563102509,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 32.2376381073076,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 23.9025260362801,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 33.6762860545711,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 27.8884279343989,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 29.5693389607863,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "NO2",
+    "year": 2019,
+    "value": 36.9478710172028,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 29.4523498700467,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 18.2186466873462,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.1269827505885,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 17.3089369842887,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 20.5966944325242,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 16.4270030952538,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 24.3303205968856,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 17.5367883869891,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 20.3954381047351,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 18.6008576020585,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.4262355273316,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 22.5044349718251,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 22.2361273351317,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 20.1565033601607,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 17.8094728177493,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 15.7678100912536,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.157594915688,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 21.0055932131823,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 23.8414357473175,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 24.0665248110277,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 18.0341147005436,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 21.6173797573072,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.5164212722645,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 18.8364354990726,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 20.9161297666347,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 18.5176550095499,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.0218362209507,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 23.0361869590326,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 17.1495379320787,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 24.2794913890242,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 19.5436109556861,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 20.6082154125683,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "NO2",
+    "year": 2025,
+    "value": 25.682895580056,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 23.589579927204,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.2633486698719,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.7812442692561,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 13.4977130948695,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.1789052173896,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 12.7824673008975,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 19.3150270103432,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 13.6361539126449,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.093144905056,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.4919496611487,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.2091933251187,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 17.7722256523617,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 17.3813208577683,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.7616736205127,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 13.9490136071909,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 12.2538687371138,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.4478694893152,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.9631865196861,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 18.916163644566,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 18.8133785733784,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.1255750601975,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.9748674289399,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.2804381099208,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.6572429059969,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.6272941921885,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 14.2271564373264,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.0862527195909,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 18.3384083728291,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 13.3900758138963,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 19.3348405891469,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 15.23639249743,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 16.1016792185152,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "NO2",
+    "year": 2030,
+    "value": 20.3163897870473,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 18.18873955244,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.5388122713489,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.6530762240361,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.2972034917964,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.9442672712072,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.2651254664253,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 17.0127384081932,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.5015246082934,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.8724285525872,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.3665183109828,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.8222696259265,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.5643567790265,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.6821306628937,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.9555577707261,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.2901830923075,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 14.9162506351314,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.2073211699466,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.7038518543998,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.9346513568975,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 17.178181806677,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.4782336341421,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.5403967179592,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.0434817480863,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.7883082606768,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.0934345104706,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.5644607263792,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.6154070754717,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.7127162592133,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.4187676575845,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.8732297682871,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 15.8078475786948,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 16.3091026673813,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "PM25",
+    "year": 2013,
+    "value": 17.4507696080985,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 15.6665137614679,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.8262630169305,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.0094326235625,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.5552605799373,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.3778547900916,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.407003599967,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.4637783184996,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.7197076110584,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.2037458121942,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.7546181625098,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.1788789915426,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.9576545923173,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.9283645698474,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.3657608637286,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.5970287061957,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.0555476107705,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.4615178539025,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.9161287709168,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.2431629721734,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.4933396976929,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.7439700689232,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.8938240123812,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.2961432215249,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.1000865329457,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.4957722993178,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.8675065555426,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.842123833255,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.0162784473777,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 12.6675716894526,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.2418327136573,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.1922506329114,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 13.5966558035545,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "PM25",
+    "year": 2016,
+    "value": 14.9999244798398,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 13.1876585109917,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.4085484653033,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.5399734052297,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.1977006637899,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.8728963189255,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.0006114268737,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.8876497377244,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.2953253174178,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.6869501960131,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.3885380937545,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.6867495209455,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.4076338277461,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.4033361207216,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.8694457596603,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.2257033459339,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 9.79168277174505,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.0525541491362,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.5237119819693,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.7700849437688,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.9036557665635,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.2730292762236,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.2068637273323,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.7105275653968,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.6001896002148,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.0507972659815,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.5126530177808,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.3532395732705,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.3581121007471,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.1750735454664,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.6733746980729,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 10.7531525222472,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 11.0056645964354,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "PM25",
+    "year": 2019,
+    "value": 12.2786604120602,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 11.7076435566789,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.38937467842229,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.42350660886815,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.16502152571145,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.74456439537615,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 8.99204940132395,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.5290429924944,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.22632575638061,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.53897115737151,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.32283186853429,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.62626917467447,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.2300625095647,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.1965981827099,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.7512821193128,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.13639655387672,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 8.82270325511377,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 8.97423472720965,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.36851596215526,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.4597334497736,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.6050940086088,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.18415361241535,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.0282113159358,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.63409060647077,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.49469197420483,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.97632704080638,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.50175863295518,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.25841837147515,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.2040828848081,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.12691609609906,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.5418423523138,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.70038311981414,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 9.84538994058432,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "PM25",
+    "year": 2025,
+    "value": 10.9080623101532,
+    "imd_score": 20.339
+  },
+  {
+    "gss_code": "E09000001",
+    "borough": "City of London",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 10.678619153565,
+    "imd_score": 14.72
+  },
+  {
+    "gss_code": "E09000002",
+    "borough": "Barking & Dagenham",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.59210042512502,
+    "imd_score": 32.768
+  },
+  {
+    "gss_code": "E09000003",
+    "borough": "Barnet",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.59159715606192,
+    "imd_score": 16.148
+  },
+  {
+    "gss_code": "E09000004",
+    "borough": "Bexley",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.37739877620469,
+    "imd_score": 16.273
+  },
+  {
+    "gss_code": "E09000005",
+    "borough": "Brent",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.90114905175924,
+    "imd_score": 25.558
+  },
+  {
+    "gss_code": "E09000006",
+    "borough": "Bromley",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.19803699950163,
+    "imd_score": 14.163
+  },
+  {
+    "gss_code": "E09000007",
+    "borough": "Camden",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.60082469498544,
+    "imd_score": 20.131
+  },
+  {
+    "gss_code": "E09000008",
+    "borough": "Croydon",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.41207691344158,
+    "imd_score": 22.477
+  },
+  {
+    "gss_code": "E09000009",
+    "borough": "Ealing",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.68037601092141,
+    "imd_score": 22.71
+  },
+  {
+    "gss_code": "E09000010",
+    "borough": "Enfield",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.49619034229713,
+    "imd_score": 25.781
+  },
+  {
+    "gss_code": "E09000011",
+    "borough": "Greenwich",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.80725924362165,
+    "imd_score": 24.464
+  },
+  {
+    "gss_code": "E09000012",
+    "borough": "Hackney",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.31854681545189,
+    "imd_score": 32.526
+  },
+  {
+    "gss_code": "E09000013",
+    "borough": "Hammersmith & Fulham",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.26215841107922,
+    "imd_score": 22.27
+  },
+  {
+    "gss_code": "E09000014",
+    "borough": "Haringey",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.87779741443658,
+    "imd_score": 27.956
+  },
+  {
+    "gss_code": "E09000015",
+    "borough": "Harrow",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.31763068009308,
+    "imd_score": 15.031
+  },
+  {
+    "gss_code": "E09000016",
+    "borough": "Havering",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.04179811304589,
+    "imd_score": 16.789
+  },
+  {
+    "gss_code": "E09000017",
+    "borough": "Hillingdon",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.16894158223411,
+    "imd_score": 18.223
+  },
+  {
+    "gss_code": "E09000018",
+    "borough": "Hounslow",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.51729288744538,
+    "imd_score": 21.487
+  },
+  {
+    "gss_code": "E09000019",
+    "borough": "Islington",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.52575439489485,
+    "imd_score": 27.535
+  },
+  {
+    "gss_code": "E09000020",
+    "borough": "Kensington & Chelsea",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.64930831925224,
+    "imd_score": 21.526
+  },
+  {
+    "gss_code": "E09000021",
+    "borough": "Kingston upon Thames",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.3913287347213,
+    "imd_score": 11.381
+  },
+  {
+    "gss_code": "E09000022",
+    "borough": "Lambeth",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.14681444501641,
+    "imd_score": 25.422
+  },
+  {
+    "gss_code": "E09000023",
+    "borough": "Lewisham",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.79779278417265,
+    "imd_score": 26.661
+  },
+  {
+    "gss_code": "E09000024",
+    "borough": "Merton",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.65959849213511,
+    "imd_score": 14.649
+  },
+  {
+    "gss_code": "E09000025",
+    "borough": "Newham",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.16163092156752,
+    "imd_score": 29.577
+  },
+  {
+    "gss_code": "E09000026",
+    "borough": "Redbridge",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.66114027942475,
+    "imd_score": 17.203
+  },
+  {
+    "gss_code": "E09000027",
+    "borough": "Richmond upon Thames",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.42960335332675,
+    "imd_score": 9.425
+  },
+  {
+    "gss_code": "E09000028",
+    "borough": "Southwark",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.33256869089175,
+    "imd_score": 25.811
+  },
+  {
+    "gss_code": "E09000029",
+    "borough": "Sutton",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.3182133292602,
+    "imd_score": 13.987
+  },
+  {
+    "gss_code": "E09000030",
+    "borough": "Tower Hamlets",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.6408464722595,
+    "imd_score": 27.913
+  },
+  {
+    "gss_code": "E09000031",
+    "borough": "Waltham Forest",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.86189956517058,
+    "imd_score": 25.209
+  },
+  {
+    "gss_code": "E09000032",
+    "borough": "Wandsworth",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 8.9687276199269,
+    "imd_score": 16.611
+  },
+  {
+    "gss_code": "E09000033",
+    "borough": "Westminster",
+    "pollutant": "PM25",
+    "year": 2030,
+    "value": 9.94291426721469,
+    "imd_score": 20.339
+  }
+]
